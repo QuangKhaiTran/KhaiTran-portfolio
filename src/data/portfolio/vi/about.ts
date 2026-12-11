@@ -6,7 +6,7 @@ export const profile: Profile = {
   avatarKey: "avatarKhai",
   bio: "Mình là Trần Quang Khái, lập trình viên full-stack ở Việt Nam.",
   longBio:
-    "Công việc của mình nằm giữa vận hành doanh nghiệp và phát triển phần mềm. Mình thích lấy những quy trình đang nằm rải rác trên spreadsheet, tin nhắn, tài liệu và thao tác thủ công — rồi biến thành hệ thống team dùng được mỗi ngày.",
+    "Công việc của mình nằm giữa vận hành doanh nghiệp và phát triển phần mềm. Mình thích lấy những quy trình đang nằm rải rác trên spreadsheet, tin nhắn, tài liệu và thao tác thủ công — rồi biến thành hệ thống team dùng được mỗi ngày. Ngoài dự án cho khách, mình đang làm hệ thống nội bộ ở Y99, và từ tháng 10/2026 làm remote cho WATF Media: website WordPress và hệ thống quản lý doanh nghiệp.",
   skills: [
     "Next.js & React",
     "TypeScript",
@@ -49,6 +49,10 @@ export const profile: Profile = {
     {
       label: "Hạ tầng",
       items: "Vercel · Docker · Redis",
+    },
+    {
+      label: "CMS",
+      items: "WordPress · CMS tự xây",
     },
     {
       label: "AI & Tự động hóa",

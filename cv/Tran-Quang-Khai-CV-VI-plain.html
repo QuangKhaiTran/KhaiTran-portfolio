@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Trần Quang Khái — Lập trình viên Full-Stack — CV</title>
+<meta name="description" content="Trần Quang Khái — Lập trình viên Full-Stack. Làm hệ thống nội bộ và website cho doanh nghiệp. Cần Thơ · Remote." />
+<style>
+  @page { size: A4; margin: 12mm 14mm 12mm; }
+
+  :root {
+    --ink: #0f172a;
+    --text: #334155;
+    --muted: #64748b;
+    --rule: #e2e8f0;
+    --accent: #1d4ed8;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 9.4pt;
+    line-height: 1.45;
+    color: var(--text);
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  strong { color: var(--ink); font-weight: 600; }
+  p, ul, h1, h2, h3 { margin: 0; }
+  ul { padding-left: 13px; }
+  li { margin: 1.5px 0; }
+  li::marker { color: #94a3b8; }
+
+  .masthead { padding-bottom: 9px; border-bottom: 2px solid var(--ink); }
+  .identity { display: flex; align-items: center; gap: 14px; }
+  h1 { font-size: 22pt; line-height: 1.1; letter-spacing: -0.015em; color: var(--ink); }
+  .title { margin-top: 2px; font-size: 11.5pt; font-weight: 600; color: var(--accent); }
+  .positioning { margin-top: 1px; font-size: 9.6pt; color: var(--muted); }
+  .contact { display: flex; flex-wrap: wrap; gap: 2px 0; margin-top: 6px; padding: 0; list-style: none; font-size: 8.3pt; }
+  .contact li { margin: 0; }
+  .contact li + li::before { content: "·"; margin: 0 5px; color: #94a3b8; }
+
+  section { margin-top: 12px; }
+  h2 {
+    margin-bottom: 6px;
+    padding-bottom: 3px;
+    border-bottom: 1px solid var(--rule);
+    font-size: 10pt;
+    text-transform: uppercase;
+    color: var(--ink);
+  }
+  .summary { text-align: justify; }
+
+  .strengths li { margin: 1px 0; }
+
+  .role + .role { margin-top: 12px; }
+  .role-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+  .role-title { font-size: 10.6pt; color: var(--ink); }
+  .role-title .org { font-weight: 400; color: var(--text); }
+  .meta { flex: none; font-size: 8.8pt; color: var(--muted); white-space: nowrap; }
+  .role-intro { margin-top: 1px; color: var(--muted); }
+
+  .project { margin-top: 7px; break-inside: avoid; }
+  .project-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+  h3 { font-size: 9.6pt; color: var(--ink); }
+  h3 .kind { font-weight: 400; color: var(--muted); }
+  .link { flex: none; font-size: 8.7pt; white-space: nowrap; }
+  .project ul { margin-top: 2px; }
+  .stack { margin-top: 2px; font-size: 8.6pt; color: var(--muted); }
+  .stack strong { color: var(--text); font-weight: 600; }
+
+  .skills { display: grid; grid-template-columns: 132px 1fr; gap: 2px 10px; }
+  .skills dt { font-weight: 600; color: var(--ink); }
+  .skills dd { margin: 0; }
+
+  .keep { break-inside: avoid; }
+  .facts p + p { margin-top: 1px; }
+  .muted { color: var(--muted); }
+
+  @media screen {
+    html { background: #f1f5f9; }
+    body { max-width: 210mm; margin: 24px auto; padding: 14mm; background: #fff; box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08), 0 8px 24px rgba(15, 23, 42, 0.06); }
+  }
+  @media screen and (max-width: 720px) {
+    body { margin: 0; padding: 20px 18px 28px; font-size: 15px; box-shadow: none; }
+    h1 { font-size: 28px; }
+    .identity { align-items: flex-start; }
+    .contact { flex-direction: column; font-size: 14px; }
+    .contact li + li::before { content: none; }
+    .role-head, .project-head { flex-direction: column; gap: 0; }
+    .meta, .link { white-space: normal; }
+    .skills { grid-template-columns: 1fr; }
+    .skills dd { margin-bottom: 6px; }
+    .summary { text-align: left; }
+    a { overflow-wrap: anywhere; }
+  }
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="identity">
+    <div>
+      <h1>Trần Quang Khái</h1>
+      <p class="title">Lập trình viên Full-Stack</p>
+      <p class="positioning">Hệ thống nội bộ · Website · Sản phẩm web</p>
+    </div>
+  </div>
+  <ul class="contact">
+    <li>Cần Thơ · Nhận việc remote</li>
+    <li><a href="tel:0817795597">0817 795 597</a></li>
+    <li><a href="https://wa.me/84817795597">WhatsApp</a></li>
+    <li><a href="mailto:tranquangkhai562@gmail.com">tranquangkhai562@gmail.com</a></li>
+    <li><a href="https://khai-tran-portfolio.vercel.app">khai-tran-portfolio.vercel.app</a></li>
+  </ul>
+</header>
+
+<main>
+
+<section>
+  <h2>Giới thiệu</h2>
+  <p class="summary">
+    Mình làm full-stack, chủ yếu xây phần mềm nội bộ và website cho doanh nghiệp.
+    Từ giữa 2025 đến nay đã làm hệ thống cho vay, nhân sự, đặt phòng khách sạn, bán hàng online và quản lý đại lý xe.
+    Thường nhận việc từ lúc nghe yêu cầu tới lúc lên server: thiết kế database, frontend, backend, tích hợp và deploy.
+    Stack hay dùng là <strong>Next.js, TypeScript, Supabase/PostgreSQL và Node.js</strong>; web cho khách thì làm thêm <strong>WordPress</strong>.
+    Ở Cần Thơ (UTC+7), nhận làm remote.
+  </p>
+</section>
+
+<section>
+  <h2>Thế mạnh</h2>
+  <ul class="strengths">
+    <li><strong>Phần mềm nội bộ</strong> — biến quy trình cho vay, nhân sự, đặt phòng, đại lý xe thành tool dùng hàng ngày</li>
+    <li><strong>Full-stack</strong> — React/Next.js phía trước, Node.js và Supabase phía sau, tự deploy</li>
+    <li><strong>Database &amp; API</strong> — thiết kế PostgreSQL, REST API, job chạy nền</li>
+    <li><strong>Phân quyền</strong> — theo vai trò và chi nhánh, Row Level Security, ghi lại thao tác quan trọng</li>
+    <li><strong>Thanh toán &amp; tích hợp</strong> — VietQR, Sepay, OnePay, webhook ngân hàng, OpenAI/Gemini</li>
+    <li><strong>Đa ngôn ngữ &amp; SEO</strong> — website tới 8 ngôn ngữ, cấu trúc URL và dữ liệu cho tìm kiếm</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Kinh nghiệm</h2>
+
+  <article class="role">
+    <div class="role-head">
+      <h3 class="role-title">Full-Stack Developer <span class="org">· WATF Media</span></h3>
+      <span class="meta">Remote · 10/2026 – Hiện tại</span>
+    </div>
+    <p class="role-intro">Agency truyền thông, marketing ở TP.HCM (<a href="https://watfmedia.com">watfmedia.com</a>).</p>
+    <div class="project">
+      <ul>
+        <li>Làm website WordPress cho khách của công ty: web doanh nghiệp, landing page, web bán hàng.</li>
+        <li>Làm hệ thống quản lý doanh nghiệp cho công ty và khách hàng.</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="role">
+    <div class="role-head">
+      <h3 class="role-title">Full-Stack Developer <span class="org">· Công ty Cổ phần Cầm đồ Y99</span></h3>
+      <span class="meta">Cần Thơ · 06/2025 – Hiện tại</span>
+    </div>
+    <p class="role-intro">Làm hệ thống nội bộ và website cho công ty cầm đồ, cho vay.</p>
+
+    <div class="project">
+      <h3>ERP &amp; quản lý khoản vay <span class="kind">· hệ thống nội bộ</span></h3>
+      <ul>
+        <li>Làm nền tảng cho vay chính của công ty: nhận hồ sơ, duyệt, giải ngân, thu nợ và xử lý nợ quá hạn. Tín dụng, kế toán và các chi nhánh dùng hàng ngày.</li>
+        <li>Thiết kế và code <strong>16 module</strong>, <strong>hơn 60 bảng PostgreSQL</strong>, <strong>200+ API</strong> và <strong>140+ màn hình</strong>.</li>
+        <li>Làm phần tính lãi và lịch trả nợ để tín dụng với kế toán nhìn cùng một số liệu.</li>
+        <li>Phân quyền 5 vai trò theo chi nhánh bằng Supabase RLS, có ghi log các thao tác quan trọng.</li>
+        <li>Tự nhắc thanh toán, gửi thông báo realtime; gắn VietQR và webhook ngân hàng để xác nhận tiền vào.</li>
+      </ul>
+      <p class="stack"><strong>Công nghệ:</strong> Next.js, TypeScript, Supabase, PostgreSQL, Redis, Bull, TanStack Query, Zod</p>
+    </div>
+
+    <div class="project">
+      <h3>Y99HR <span class="kind">· hệ thống nội bộ</span></h3>
+      <ul>
+        <li>Bỏ đăng ký ca bằng giấy: làm trang admin xếp ca và app PWA trên điện thoại để nhân viên đăng ký ca, chấm công, xem lương và nhận thông báo.</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <div class="project-head">
+        <h3>Website công ty &amp; CMS</h3>
+        <a class="link" href="https://vayicloudcantho.com">vayicloudcantho.com</a>
+      </div>
+      <ul>
+        <li>Làm website dịch vụ vay và CMS cho marketing: trang sản phẩm có SEO, bản đồ chi nhánh, soạn bài bằng TipTap, tự tối ưu ảnh.</li>
+        <li>Đẩy form đăng ký từ web vào hệ thống cho vay; nếu kết nối lỗi thì lưu tạm để không mất khách.</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="role">
+    <div class="role-head">
+      <h3 class="role-title">Freelance Full-Stack Developer <span class="org">· Tự do</span></h3>
+      <span class="meta">Remote · 09/2025 – Hiện tại</span>
+    </div>
+    <p class="role-intro">Nhận dự án cho khách ở Việt Nam và Singapore, làm từ đầu tới lúc bàn giao.</p>
+
+    <div class="project">
+      <div class="project-head">
+        <h3>Y Hotel <span class="kind">· đặt phòng &amp; quản lý vận hành</span></h3>
+        <a class="link" href="https://yhotel.vn">yhotel.vn</a>
+      </div>
+      <ul>
+        <li>Làm website đặt phòng cho khách và trang quản lý cho nhân viên, khách sạn 2 chi nhánh, xong trong 12 tuần.</li>
+        <li>Hiện phòng trống realtime, đặt nhiều phòng cùng lúc, chặn trùng phòng ngay ở database.</li>
+        <li>Gắn Sepay và OnePay, tiền vào thì tự xác nhận; phân quyền theo vai trò và chi nhánh; giao diện khách có Việt, Anh, Trung.</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <div class="project-head">
+        <h3>GCM Manager <span class="kind">· quản lý đại lý ô tô</span></h3>
+        <span class="link muted">Hệ thống nội bộ</span>
+      </div>
+      <ul>
+        <li>Làm phần mềm nội bộ để đại lý theo dõi từng deal: từ lần đầu gặp khách tới lúc ký hợp đồng.</li>
+        <li>Hơn 16 module — kho xe, CRM, hợp đồng, công nợ, hồ sơ đăng ký — có xuất Excel/PDF và phân tích bằng Gemini.</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <div class="project-head">
+        <h3>Asia Night Life <span class="kind">· tìm địa điểm giải trí đa ngôn ngữ</span></h3>
+        <a class="link" href="https://asianightlife.sg">asianightlife.sg</a>
+      </div>
+      <ul>
+        <li>Làm website và trang quản trị với hơn 100 địa điểm ở 4 nước, 8 ngôn ngữ, có trợ lý AI gợi ý chỗ chơi.</li>
+        <li>Đổi URL từ ID sang slug dễ đọc mà không gãy link cũ; setup JSON-LD, hreflang và sitemap.</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <div class="project-head">
+        <h3>Cafinex <span class="kind">· bán hàng online &amp; CMS</span></h3>
+        <a class="link" href="https://cafinex.vn">cafinex.vn</a>
+      </div>
+      <ul>
+        <li>Làm shop online và trang quản trị cho cửa hàng thiết bị cà phê: khoảng 195 API, 41 model MongoDB, tool dựng trang chủ để team tự sửa.</li>
+        <li>Phân quyền nhân viên khoảng 40 quyền, test end-to-end bằng Playwright; deploy bằng Docker Compose, Nginx và Redis trên VPS.</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <div class="project-head">
+        <h3>VinFast Ngọc Anh <span class="kind">· website đại lý</span></h3>
+        <a class="link" href="https://vinfast3scamau.com">vinfast3scamau.com</a>
+      </div>
+      <ul>
+        <li>Làm website đại lý với 30 mẫu xe và hơn 80 phụ kiện, đồng bộ từ site VinFast bằng script Node.js; khách đặt lịch lái thử và đặt cọc online.</li>
+      </ul>
+    </div>
+  </article>
+</section>
+
+<section class="keep">
+  <h2>Dự án cá nhân</h2>
+  <div class="project">
+    <div class="project-head">
+      <h3>PETID Vietnam <span class="kind">· tự làm · đang phát triển</span></h3>
+      <a class="link" href="https://petid.vn">petid.vn</a>
+    </div>
+    <ul>
+      <li>Sản phẩm mình tự làm: định danh thú cưng bằng mã QR, gồm app điện thoại, website và trang quản trị cho admin, phòng khám, cửa hàng.</li>
+      <li>Ai nhặt được thú lạc quét QR là liên hệ được chủ, không cần cài app; có sổ sức khỏe, bản đồ thú lạc và gian hàng.</li>
+      <li>Khoảng 65 bảng dữ liệu và 15 hàm serverless; stack: React Native, Expo, React, TypeScript, Supabase, Redis.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="keep">
+  <h2>Kỹ năng</h2>
+  <dl class="skills">
+    <dt>Ngôn ngữ</dt><dd>TypeScript · JavaScript · SQL · Python</dd>
+    <dt>Frontend</dt><dd>React · Next.js · React Native / Expo · Tailwind CSS · shadcn/ui · Radix UI · TanStack Query · Framer Motion</dd>
+    <dt>Backend &amp; Data</dt><dd>Node.js · REST API · Supabase · PostgreSQL · MongoDB · Redis · Webhook · Job nền</dd>
+    <dt>CMS</dt><dd>WordPress</dd>
+    <dt>Tích hợp</dt><dd>VietQR · Sepay · OnePay · OpenAI · Gemini · Resend · Leaflet</dd>
+    <dt>DevOps &amp; Test</dt><dd>Vercel · Docker · Nginx · VPS · Git · Vitest · Playwright</dd>
+    <dt>Khác</dt><dd>Phân quyền · Bảo mật · Đa ngôn ngữ · SEO kỹ thuật · PWA</dd>
+  </dl>
+</section>
+
+<section class="keep facts">
+  <h2>Học vấn</h2>
+  <p>Từng học Kỹ thuật phần mềm tại <strong>Đại học Cần Thơ</strong> · Khóa 47 (nhập học 2021)</p>
+</section>
+
+<section class="keep facts">
+  <h2>Ngoại ngữ</h2>
+  <p><strong>Tiếng Việt</strong> — bản ngữ · <strong>Tiếng Anh</strong> — VSTEP B1</p>
+</section>
+
+</main>
+</body>
+</html>

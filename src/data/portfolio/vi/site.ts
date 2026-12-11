@@ -25,7 +25,8 @@ export const siteConfig: SiteConfig = {
   },
   contact: {
     email: EMAIL,
-    phone: "",
+    phone: "0817 795 597",
+    whatsapp: enSite.contact.whatsapp,
     address: "Cần Thơ, Việt Nam",
     bookingUrl: BOOKING_URL,
     calendlyUrl:

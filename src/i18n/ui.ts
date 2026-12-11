@@ -48,6 +48,7 @@ export type UiCopy = {
   faqEyebrow: string;
   faqTitle: string;
   contactOrEmail: string;
+  contactOrPhone: string;
   contactNextSteps: string;
   contactSteps: string[];
   testimonialsViewProject: string;
@@ -145,6 +146,7 @@ export const uiCopy: Record<Locale, UiCopy> = {
     faqEyebrow: "FAQ",
     faqTitle: "Common questions from new clients",
     contactOrEmail: "Or email directly:",
+    contactOrPhone: "Phone / WhatsApp:",
     contactNextSteps: "What happens next",
     contactSteps: [
       "I read your brief and reply within 48 hours.",
@@ -247,6 +249,7 @@ export const uiCopy: Record<Locale, UiCopy> = {
     faqEyebrow: "FAQ",
     faqTitle: "Câu hỏi thường gặp từ khách mới",
     contactOrEmail: "Hoặc gửi email trực tiếp:",
+    contactOrPhone: "Điện thoại / WhatsApp:",
     contactNextSteps: "Sau khi bạn gửi",
     contactSteps: [
       "Mình đọc kỹ và phản hồi trong vòng 48 giờ.",

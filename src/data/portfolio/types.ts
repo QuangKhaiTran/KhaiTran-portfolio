@@ -75,6 +75,7 @@ export interface SiteConfig {
   contact: {
     email: string;
     phone?: string;
+    whatsapp?: string;
     address: string;
     /** Calendly or similar booking URL. Leave empty to fall back to mailto. */
     bookingUrl: string;

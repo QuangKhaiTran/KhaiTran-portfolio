@@ -932,7 +932,7 @@ export function FinalCta() {
 export function ContactSection() {
   const { content, t } = useLocale();
   const { contact: copy } = content.siteConfig.sections;
-  const email = content.siteConfig.contact.email;
+  const { email, phone, whatsapp } = content.siteConfig.contact;
   const [form, setForm] = useState<{
     name: string;
     email: string;
@@ -994,6 +994,19 @@ export function ContactSection() {
                 {email}
               </a>
             </p>
+            {phone ? (
+              <p className="mt-2 text-sm text-muted-foreground">
+                {t.contactOrPhone}{" "}
+                <a
+                  href={whatsapp ? `https://wa.me/${whatsapp}` : `tel:${phone.replace(/\s/g, "")}`}
+                  target={whatsapp ? "_blank" : undefined}
+                  rel={whatsapp ? "noopener noreferrer" : undefined}
+                  className="font-medium text-foreground underline-offset-4 hover:underline"
+                >
+                  {phone}
+                </a>
+              </p>
+            ) : null}
           </Reveal>
         </div>
         <Reveal delay={0.1}>
@@ -1164,6 +1177,18 @@ export function Footer() {
                 Email
               </a>
             </li>
+            {contact.whatsapp ? (
+              <li>
+                <a
+                  href={`https://wa.me/${contact.whatsapp}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="link-underline hover:text-background"
+                >
+                  WhatsApp
+                </a>
+              </li>
+            ) : null}
             {social.github ? (
               <li>
                 <a
