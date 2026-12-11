@@ -102,7 +102,7 @@ export const moreProjects: MoreProject[] = [
     tag: "Tài chính · CMS · Website doanh nghiệp",
     desc: "Website công ty tài chính mà marketing tự cập nhật được, giúp biến người xem thành khách hỏi vay.",
     role: "Phát triển full-stack",
-    liveUrl: "https://vayicloudcantho.com/",
+    liveUrl: "https://y99.vn/",
   },
   {
     slug: "asia-night-life-platform",

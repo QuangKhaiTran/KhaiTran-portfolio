@@ -102,7 +102,7 @@ export const moreProjects: MoreProject[] = [
     tag: "Finance · CMS · Business Website",
     desc: "A finance company website that marketing updates on its own, turning visitors into loan inquiries.",
     role: "Full-stack development",
-    liveUrl: "https://vayicloudcantho.com/",
+    liveUrl: "https://y99.vn/",
   },
   {
     slug: "asia-night-life-platform",

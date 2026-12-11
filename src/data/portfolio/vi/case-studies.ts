@@ -252,14 +252,14 @@ export const caseStudies: CaseStudy[] = [
     closing: "Xây để doanh nghiệp tài chính có mặt tốt trên internet và tự vận hành nội dung hằng ngày.",
     imageKey: "projectY99",
     tag: "Fintech · Website + CMS",
-    title: "Y99 Finance — vayicloudcantho.com",
-    liveUrl: "https://vayicloudcantho.com/",
-    liveUrlLabel: "Xem website — vayicloudcantho.com",
+    title: "Y99 Finance — y99.vn",
+    liveUrl: "https://y99.vn/",
+    liveUrlLabel: "Xem website — y99.vn",
     problem:
       "Y99 Finance (Cần Thơ) làm dịch vụ cầm đồ và vay nhanh. Họ cần một website lên Google tốt với các sản phẩm như vay cavet xe, cavet ô tô, vay iCloud; giúp khách tìm chi nhánh gần nhất và để lại thông tin đăng ký vay — kèm cách để marketing tự cập nhật nội dung, và thông tin khách phải tới thẳng đội cho vay.",
     solution:
       "Hai phần kết nối với nhau: website công khai gồm trang sản phẩm, tin tức, bản đồ chi nhánh và form đăng ký; cùng một hệ thống quản lý để marketing tự sửa tin tức, sản phẩm, chi nhánh, hình ảnh và banner mà không đụng tới code. Khi bật tính năng, mọi yêu cầu vay từ website còn được tự động chuyển sang phần mềm cho vay nội bộ của công ty.",
-    result: "Đang chạy trên vayicloudcantho.com",
+    result: "Đang chạy trên y99.vn",
     year: "2026",
     client: {
       name: "Y99 Finance",
@@ -280,7 +280,7 @@ export const caseStudies: CaseStudy[] = [
       "Vercel",
     ],
     overview:
-      "Mình xây website đang chạy của Y99 Finance tại vayicloudcantho.com, cùng hệ thống mà đội marketing dùng để quản lý nó. Yêu cầu vay từ website có thể chuyển thẳng vào phần mềm cho vay của công ty. Dự án này nói về website và hệ thống nội dung — không bao gồm phần mềm cho vay nội bộ.",
+      "Mình xây website đang chạy của Y99 Finance tại y99.vn, cùng hệ thống mà đội marketing dùng để quản lý nó. Yêu cầu vay từ website có thể chuyển thẳng vào phần mềm cho vay của công ty. Dự án này nói về website và hệ thống nội dung — không bao gồm phần mềm cho vay nội bộ.",
     challenges: [
       "Một schema CMS phục vụ cả đọc RLS công khai và ghi đặc quyền phía admin",
       "Độ tin cậy lead: vẫn lưu CMS dù sync LMS lỗi (cảnh báo, không fail cứng)",
@@ -296,7 +296,7 @@ export const caseStudies: CaseStudy[] = [
       "Đưa GTM + Facebook Pixel; fallback dữ liệu tĩnh khi CMS không sẵn sàng",
     ],
     outcomes: [
-      "vayicloudcantho.com đang chạy với trang sản phẩm, chi nhánh, tin tức, tuyển dụng và pháp lý",
+      "y99.vn đang chạy với trang sản phẩm, chi nhánh, tin tức, tuyển dụng và pháp lý",
       "Marketing tự đăng tin, tự cập nhật sản phẩm và chi nhánh",
       "Mọi yêu cầu từ website đều được lưu lại — kể cả khi kết nối sang phần mềm cho vay bị gián đoạn, không mất khách nào",
       "Khách tìm chi nhánh gần nhất ngay trên bản đồ",

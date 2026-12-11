@@ -253,14 +253,14 @@ export const caseStudies: CaseStudy[] = [
     closing: "Built to support digital presence and content operations for a finance business.",
     imageKey: "projectY99",
     tag: "Fintech · Website + CMS",
-    title: "Y99 Finance — vayicloudcantho.com",
-    liveUrl: "https://vayicloudcantho.com/",
-    liveUrlLabel: "View live site — vayicloudcantho.com",
+    title: "Y99 Finance — y99.vn",
+    liveUrl: "https://y99.vn/",
+    liveUrlLabel: "View live site — y99.vn",
     problem:
       "Y99 Finance (Cần Thơ) offers pawn and quick-loan services. They needed a website that shows up on Google for products like vehicle-registration loans and iCloud loans, helps customers find the nearest branch, and collects loan inquiries — plus a way for marketing to update content themselves, with inquiries reaching the loan team directly.",
     solution:
       "Two connected pieces: a public website with product pages, news, a branch map, and inquiry forms; and a management system where marketing edits news, products, branches, images, and banners without touching code. When enabled, every inquiry from the website is also sent automatically to the company's internal loan software.",
-    result: "Live on vayicloudcantho.com",
+    result: "Live on y99.vn",
     year: "2026",
     client: {
       name: "Y99 Finance",
@@ -281,7 +281,7 @@ export const caseStudies: CaseStudy[] = [
       "Vercel",
     ],
     overview:
-      "I built Y99 Finance's live website at vayicloudcantho.com, together with the system their marketing team uses to run it. Inquiries from the site can flow straight into the company's loan software. This case study covers the website and content system — not the internal loan software itself.",
+      "I built Y99 Finance's live website at y99.vn, together with the system their marketing team uses to run it. Inquiries from the site can flow straight into the company's loan software. This case study covers the website and content system — not the internal loan software itself.",
     challenges: [
       "One CMS schema feeding both public RLS reads and privileged admin writes",
       "Lead reliability: persist to CMS even if LMS sync fails (warning, not hard fail)",
@@ -297,7 +297,7 @@ export const caseStudies: CaseStudy[] = [
       "Shipped GTM + Facebook Pixel; static data fallbacks when CMS unavailable",
     ],
     outcomes: [
-      "vayicloudcantho.com is live with product, branch, news, recruitment, and legal pages",
+      "y99.vn is live with product, branch, news, recruitment, and legal pages",
       "Marketing publishes news and updates products and branches on their own",
       "Every website inquiry is saved — even if the connection to the loan software has a hiccup, no lead is lost",
       "Customers can find the nearest branch on an interactive map",

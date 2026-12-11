@@ -49,7 +49,7 @@ export const clientLogos: ClientLogo[] = [
   {
     name: "Y99 Finance",
     industry: "Finance",
-    url: "https://vayicloudcantho.com/",
+    url: "https://y99.vn/",
     logoKey: "y99",
   },
   {
