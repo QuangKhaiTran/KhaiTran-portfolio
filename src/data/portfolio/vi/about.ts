@@ -17,7 +17,7 @@ export const profile: Profile = {
   ],
   languages: [
     "Tiếng Việt — Bản ngữ",
-    "English — Dùng tốt trong công việc",
+    "Tiếng Anh — Trung cấp: đọc hiểu tốt, giao tiếp thoải mái trong công việc",
   ],
   values: [
     {

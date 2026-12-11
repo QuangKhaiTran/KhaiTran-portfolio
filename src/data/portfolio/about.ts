@@ -17,7 +17,7 @@ export const profile: Profile = {
   ],
   languages: [
     "Vietnamese — Native",
-    "English — Professional working proficiency",
+    "English — Intermediate: strong reading, comfortable in work conversations",
   ],
   values: [
     {
