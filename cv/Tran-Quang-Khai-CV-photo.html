@@ -176,11 +176,10 @@
     <div class="project">
       <h3>ERP &amp; Loan Management Platform <span class="kind">· internal system</span></h3>
       <ul>
-        <li>Built the company's core loan platform, covering the workflow from application and approval to disbursement, repayment and collections; used daily by credit, accounting and branch staff.</li>
-        <li>Designed and developed <strong>16 modules</strong> with <strong>60+ PostgreSQL tables</strong>, <strong>200+ APIs</strong> and <strong>140+ screens</strong>.</li>
-        <li>Implemented interest and repayment-schedule calculations so credit and accounting work from the same figures.</li>
-        <li>Set up access control for 5 roles, scoped by branch, with Supabase Row Level Security, plus audit logging of key actions.</li>
-        <li>Automated payment reminders and real-time notifications; integrated VietQR and bank webhooks for payment confirmation.</li>
+        <li>Brought the whole loan journey — application, approval, disbursement, repayment and collections — into one system used daily by credit, accounting and branch staff.</li>
+        <li>Made interest and repayment schedules exact, so credit and accounting work from the same figures.</li>
+        <li>Each person sees only the data for their role and branch, and every key action is logged so approvals are easy to trace.</li>
+        <li>Overdue tracking and payment reminders run automatically; VietQR transfers are confirmed automatically instead of being checked against bank statements.</li>
       </ul>
       <p class="stack"><strong>Stack:</strong> Next.js, TypeScript, Supabase, PostgreSQL, Redis, Bull, TanStack Query, Zod</p>
     </div>
@@ -188,7 +187,7 @@
     <div class="project">
       <h3>Y99HR <span class="kind">· internal system</span></h3>
       <ul>
-        <li>Replaced manual shift sign-ups with an admin dashboard for shift planning and a mobile PWA where staff register shifts, check in/out, view payslips and receive notifications.</li>
+        <li>Replaced manual shift sign-ups: managers plan shifts in an admin dashboard, and staff sign up for shifts, check in/out, view payslips and get notifications on their phones.</li>
       </ul>
     </div>
 
@@ -198,8 +197,8 @@
         <a class="link" href="https://vayicloudcantho.com">vayicloudcantho.com</a>
       </div>
       <ul>
-        <li>Built the public loan website and a CMS for the marketing team: SEO-oriented product pages, branch map, article editor (TipTap) and automatic image optimization.</li>
-        <li>Connected website inquiries to the loan system, with fallback storage so no lead is lost when the integration fails.</li>
+        <li>The marketing team publishes news and updates products, branches, images and SEO titles on their own, without a developer.</li>
+        <li>Customers find the nearest branch on a map and apply online; inquiries flow into the loan software and are still saved if the connection fails, so no lead is lost.</li>
       </ul>
     </div>
   </article>
@@ -217,9 +216,9 @@
         <a class="link" href="https://yhotel.vn">yhotel.vn</a>
       </div>
       <ul>
-        <li>Built a guest booking website and staff dashboard for a two-branch hotel, delivered in 12 weeks.</li>
-        <li>Implemented live availability and multi-room bookings, with double-booking prevented at the database level.</li>
-        <li>Integrated Sepay and OnePay with automatic payment confirmation; added role- and branch-based permissions and guest pages in Vietnamese, English and Chinese.</li>
+        <li>Replaced phone, chat and spreadsheet bookings at a two-branch hotel with a guest booking website and a front-desk dashboard, delivered in 12 weeks.</li>
+        <li>Live availability means a room can no longer be double-booked; guests book on their own 24/7 in Vietnamese, English or Chinese.</li>
+        <li>Bank and card payments are confirmed automatically, with no manual matching; revenue and occupancy reports are ready without exporting spreadsheets.</li>
       </ul>
     </div>
 
@@ -229,8 +228,8 @@
         <span class="link muted">Internal system</span>
       </div>
       <ul>
-        <li>Built an internal system that lets a car dealership follow each deal from first customer contact to signed contract.</li>
-        <li>Developed 16+ modules — inventory, CRM, contracts, finance and debt, registration paperwork — with Excel/PDF exports and AI-generated insights (Gemini).</li>
+        <li>Brought a dealership's inventory, customers, contracts, debt and registration paperwork into one system, so sales, finance and legal follow each deal from first contact to signed contract.</li>
+        <li>Reports and documents export to Excel/PDF, and a Gemini-powered assistant highlights insights in the data.</li>
       </ul>
     </div>
 
@@ -240,8 +239,8 @@
         <a class="link" href="https://asianightlife.sg">asianightlife.sg</a>
       </div>
       <ul>
-        <li>Built a public site and admin dashboard listing 100+ venues across 4 countries in 8 languages, with an AI assistant that recommends venues.</li>
-        <li>Migrated all venue URLs from IDs to readable slugs without breaking existing links; set up JSON-LD, hreflang and sitemaps.</li>
+        <li>Public site and admin dashboard for 100+ venues across 4 countries in 8 languages; visitors describe what they want and an AI assistant suggests matching venues.</li>
+        <li>Switched page links from ID numbers to readable venue names without breaking any old link, and set every page and language up to rank on Google.</li>
       </ul>
     </div>
 
@@ -251,8 +250,8 @@
         <a class="link" href="https://cafinex.vn">cafinex.vn</a>
       </div>
       <ul>
-        <li>Built an online store and back office for a coffee equipment business: ~195 API routes, 41 MongoDB models and a homepage builder the team edits without a developer.</li>
-        <li>Added staff access control with ~40 permissions and Playwright end-to-end tests; deployed with Docker Compose, Nginx and Redis on a VPS.</li>
+        <li>Online store for a coffee equipment business; the team updates the homepage, products, images and SEO themselves, without calling a developer.</li>
+        <li>Retail orders and business quote requests are handled in one place, and each staff member only sees the tools for their job.</li>
       </ul>
     </div>
 
@@ -262,7 +261,7 @@
         <a class="link" href="https://vinfast3scamau.com">vinfast3scamau.com</a>
       </div>
       <ul>
-        <li>Built a dealer website whose catalog of 30 car and e-scooter models and 80+ accessories is synced from VinFast's site by Node.js scripts; includes online test-drive and deposit booking.</li>
+        <li>Dealer website in Ca Mau with 30+ vehicle models and 80+ accessories; specs and prices sync automatically from VinFast, and customers book test drives, deposits and quotes online.</li>
       </ul>
     </div>
   </article>
@@ -276,9 +275,9 @@
       <a class="link" href="https://petid.vn">petid.vn</a>
     </div>
     <ul>
-    <li>Personal product, built solo: a digital pet ID delivered as five connected apps — a mobile app, a website, and dashboards for admins, vet clinics and pet shops.</li>
-    <li>Anyone who finds a lost pet can scan its QR tag to reach the owner, with no app or login required; also includes health records, a lost-pet map and a multi-shop store.</li>
-    <li>~65 database tables and 15 serverless functions; built with React Native, Expo, React, TypeScript, Supabase and Redis.</li>
+      <li>Personal product, built solo: a digital pet ID with a mobile app, a website, and dashboards for admins, vet clinics and pet shops.</li>
+      <li>Anyone who finds a lost pet can scan its QR tag to reach the owner, with no app or login required; also includes health records, a lost-pet map and a multi-shop store.</li>
+      <li>Built with React Native, Expo, React, TypeScript, Supabase and Redis.</li>
     </ul>
   </div>
 </section>
